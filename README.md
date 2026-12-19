@@ -17,38 +17,38 @@
 
 |                    | :abacus: | :label: ADA-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `0.1355` |
+| :white_check_mark: | _Last Price_ | `0.1343` |
 | :white_check_mark: | _High Price 24h_ | `0.1359` |
-| :white_check_mark: | _Low Price 24h_ | `0.1245` |
-| :white_check_mark: | _Change Rate_ | `0.0753` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Low Price 24h_ | `0.1281` |
+| :white_check_mark: | _Change Rate_ | `0.0467` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: ALGO-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `0.00006732` |
-| :white_check_mark: | _High Price 24h_ | `0.00007334` |
-| :white_check_mark: | _Low Price 24h_ | `0.00006694` |
-| :white_check_mark: | _Change Rate_ | `-0.0742` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Last Price_ | `0.00006772` |
+| :white_check_mark: | _High Price 24h_ | `0.00007166` |
+| :white_check_mark: | _Low Price 24h_ | `0.00006672` |
+| :white_check_mark: | _Change Rate_ | `-0.0358` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: ATOM-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `0.00002111` |
+| :white_check_mark: | _Last Price_ | `0.0000209` |
 | :white_check_mark: | _High Price 24h_ | `0.00002125` |
 | :white_check_mark: | _Low Price 24h_ | `0.00002048` |
-| :white_check_mark: | _Change Rate_ | `0.0178` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Change Rate_ | `0` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: AVAX-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `0.00013159` |
-| :white_check_mark: | _High Price 24h_ | `0.00013312` |
+| :white_check_mark: | _Last Price_ | `0.00012994` |
+| :white_check_mark: | _High Price 24h_ | `0.00013297` |
 | :white_check_mark: | _Low Price 24h_ | `0.000122` |
-| :white_check_mark: | _Change Rate_ | `-0.0114` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Change Rate_ | `-0.0193` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: BCH-USDT    |
@@ -56,98 +56,98 @@
 | :white_check_mark: | _Last Price_ | `186.42` |
 | :white_check_mark: | _High Price 24h_ | `186.42` |
 | :white_check_mark: | _Low Price 24h_ | `172.36` |
-| :white_check_mark: | _Change Rate_ | `0.0563` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Change Rate_ | `0.0815` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: BTC-USDT    |
 |:------------------:|:------------------------|:-----------|
 | :white_check_mark: | _Last Price_ | `46215.58` |
 | :white_check_mark: | _High Price 24h_ | `46215.58` |
-| :white_check_mark: | _Low Price 24h_ | `44249.28` |
-| :white_check_mark: | _Change Rate_ | `0.0444` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Low Price 24h_ | `45420.73` |
+| :white_check_mark: | _Change Rate_ | `0.0174` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: CAKE-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `1.458` |
+| :white_check_mark: | _Last Price_ | `1.446` |
 | :white_check_mark: | _High Price 24h_ | `1.462` |
-| :white_check_mark: | _Low Price 24h_ | `1.338` |
-| :white_check_mark: | _Change Rate_ | `0.0572` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Low Price 24h_ | `1.38` |
+| :white_check_mark: | _Change Rate_ | `0.0277` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: DASH-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `0.0006206` |
+| :white_check_mark: | _Last Price_ | `0.0006156` |
 | :white_check_mark: | _High Price 24h_ | `0.0006316` |
 | :white_check_mark: | _Low Price 24h_ | `0.0006155` |
-| :white_check_mark: | _Change Rate_ | `-0.007` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Change Rate_ | `-0.0126` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: DGB-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `0.002228` |
-| :white_check_mark: | _High Price 24h_ | `0.002253` |
-| :white_check_mark: | _Low Price 24h_ | `0.002127` |
-| :white_check_mark: | _Change Rate_ | `0.0248` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Last Price_ | `0.002246` |
+| :white_check_mark: | _High Price 24h_ | `0.002275` |
+| :white_check_mark: | _Low Price 24h_ | `0.002133` |
+| :white_check_mark: | _Change Rate_ | `0.0529` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: DOGE-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `0.05041` |
-| :white_check_mark: | _High Price 24h_ | `0.05041` |
-| :white_check_mark: | _Low Price 24h_ | `0.04531` |
-| :white_check_mark: | _Change Rate_ | `0.1033` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Last Price_ | `0.05027` |
+| :white_check_mark: | _High Price 24h_ | `0.05049` |
+| :white_check_mark: | _Low Price 24h_ | `0.04631` |
+| :white_check_mark: | _Change Rate_ | `0.0855` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: DOT-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `0.5962` |
+| :white_check_mark: | _Last Price_ | `0.5942` |
 | :white_check_mark: | _High Price 24h_ | `0.6007` |
-| :white_check_mark: | _Low Price 24h_ | `0.5629` |
-| :white_check_mark: | _Change Rate_ | `0.0524` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Low Price 24h_ | `0.5737` |
+| :white_check_mark: | _Change Rate_ | `0.0357` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: ETC-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `5.0494` |
+| :white_check_mark: | _Last Price_ | `5.0276` |
 | :white_check_mark: | _High Price 24h_ | `5.111` |
-| :white_check_mark: | _Low Price 24h_ | `4.6208` |
-| :white_check_mark: | _Change Rate_ | `0.0825` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Low Price 24h_ | `4.6861` |
+| :white_check_mark: | _Change Rate_ | `0.0728` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: ETH-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `0.03332` |
+| :white_check_mark: | _Last Price_ | `0.033` |
 | :white_check_mark: | _High Price 24h_ | `0.03369` |
-| :white_check_mark: | _Low Price 24h_ | `0.03217` |
-| :white_check_mark: | _Change Rate_ | `0.0344` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Low Price 24h_ | `0.03268` |
+| :white_check_mark: | _Change Rate_ | `0.0054` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: LINK-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `0.00017083` |
+| :white_check_mark: | _Last Price_ | `0.00016842` |
 | :white_check_mark: | _High Price 24h_ | `0.00017264` |
-| :white_check_mark: | _Low Price 24h_ | `0.0001686` |
-| :white_check_mark: | _Change Rate_ | `0.005` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Low Price 24h_ | `0.00016842` |
+| :white_check_mark: | _Change Rate_ | `-0.0181` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: LTC-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `0.02785` |
-| :white_check_mark: | _High Price 24h_ | `0.0284` |
+| :white_check_mark: | _Last Price_ | `0.02745` |
+| :white_check_mark: | _High Price 24h_ | `0.02804` |
 | :white_check_mark: | _Low Price 24h_ | `0.027` |
-| :white_check_mark: | _Change Rate_ | `-0.0193` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Change Rate_ | `0.0025` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: QTUM-USDT    |
@@ -155,62 +155,62 @@
 | :white_check_mark: | _Last Price_ | `0.583` |
 | :white_check_mark: | _High Price 24h_ | `0.588` |
 | :white_check_mark: | _Low Price 24h_ | `0.54` |
-| :white_check_mark: | _Change Rate_ | `0.0466` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Change Rate_ | `0.0318` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: SHIB-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `0.00006674` |
-| :white_check_mark: | _High Price 24h_ | `0.00007251` |
+| :white_check_mark: | _Last Price_ | `0.00006722` |
+| :white_check_mark: | _High Price 24h_ | `0.00007032` |
 | :white_check_mark: | _Low Price 24h_ | `0.00006522` |
-| :white_check_mark: | _Change Rate_ | `-0.0795` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Change Rate_ | `-0.0008` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: SOL-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `20.214` |
+| :white_check_mark: | _Last Price_ | `20.565` |
 | :white_check_mark: | _High Price 24h_ | `21.19` |
-| :white_check_mark: | _Low Price 24h_ | `19.489` |
-| :white_check_mark: | _Change Rate_ | `0.0316` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Low Price 24h_ | `19.618` |
+| :white_check_mark: | _Change Rate_ | `0.0345` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: TRX-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `0.283` |
-| :white_check_mark: | _High Price 24h_ | `0.2837` |
-| :white_check_mark: | _Low Price 24h_ | `0.2802` |
-| :white_check_mark: | _Change Rate_ | `0.0071` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Last Price_ | `0.2835` |
+| :white_check_mark: | _High Price 24h_ | `0.2843` |
+| :white_check_mark: | _Low Price 24h_ | `0.2805` |
+| :white_check_mark: | _Change Rate_ | `0.006` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: UNI-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `4.4842` |
+| :white_check_mark: | _Last Price_ | `4.4787` |
 | :white_check_mark: | _High Price 24h_ | `4.5068` |
-| :white_check_mark: | _Low Price 24h_ | `3.9591` |
-| :white_check_mark: | _Change Rate_ | `0.1247` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Low Price 24h_ | `4.0959` |
+| :white_check_mark: | _Change Rate_ | `0.092` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: XLM-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `0.00000256` |
-| :white_check_mark: | _High Price 24h_ | `0.00000262` |
-| :white_check_mark: | _Low Price 24h_ | `0.00000255` |
-| :white_check_mark: | _Change Rate_ | `-0.0225` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Last Price_ | `0.00000252` |
+| :white_check_mark: | _High Price 24h_ | `0.0000026` |
+| :white_check_mark: | _Low Price 24h_ | `0.00000252` |
+| :white_check_mark: | _Change Rate_ | `-0.0205` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 |                    | :abacus: | :label: XRP-USDT    |
 |:------------------:|:------------------------|:-----------|
-| :white_check_mark: | _Last Price_ | `0.8036` |
-| :white_check_mark: | _High Price 24h_ | `0.8036` |
+| :white_check_mark: | _Last Price_ | `0.8023` |
+| :white_check_mark: | _High Price 24h_ | `0.804` |
 | :white_check_mark: | _Low Price 24h_ | `0.7605` |
-| :white_check_mark: | _Change Rate_ | `0.0566` |
-| :white_check_mark: | _Last Updated_ | `2026-12-19 10:36:28` |
+| :white_check_mark: | _Change Rate_ | `0.0549` |
+| :white_check_mark: | _Last Updated_ | `2026-12-19 15:46:47` |
 
 
 
@@ -220,193 +220,193 @@
 [
     {
         "symbol": "ADA-USDT",
-        "lastPrice": "0.1355",
+        "lastPrice": "0.1343",
         "highPrice24h": "0.1359",
-        "lowPrice24h": "0.1245",
-        "changeRate": "0.0753",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "lowPrice24h": "0.1281",
+        "changeRate": "0.0467",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "ALGO-USDT",
-        "lastPrice": "0.00006732",
-        "highPrice24h": "0.00007334",
-        "lowPrice24h": "0.00006694",
-        "changeRate": "-0.0742",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "lastPrice": "0.00006772",
+        "highPrice24h": "0.00007166",
+        "lowPrice24h": "0.00006672",
+        "changeRate": "-0.0358",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "ATOM-USDT",
-        "lastPrice": "0.00002111",
+        "lastPrice": "0.0000209",
         "highPrice24h": "0.00002125",
         "lowPrice24h": "0.00002048",
-        "changeRate": "0.0178",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "changeRate": "0",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "AVAX-USDT",
-        "lastPrice": "0.00013159",
-        "highPrice24h": "0.00013312",
+        "lastPrice": "0.00012994",
+        "highPrice24h": "0.00013297",
         "lowPrice24h": "0.000122",
-        "changeRate": "-0.0114",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "changeRate": "-0.0193",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "BCH-USDT",
         "lastPrice": "186.42",
         "highPrice24h": "186.42",
         "lowPrice24h": "172.36",
-        "changeRate": "0.0563",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "changeRate": "0.0815",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "BTC-USDT",
         "lastPrice": "46215.58",
         "highPrice24h": "46215.58",
-        "lowPrice24h": "44249.28",
-        "changeRate": "0.0444",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "lowPrice24h": "45420.73",
+        "changeRate": "0.0174",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "CAKE-USDT",
-        "lastPrice": "1.458",
+        "lastPrice": "1.446",
         "highPrice24h": "1.462",
-        "lowPrice24h": "1.338",
-        "changeRate": "0.0572",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "lowPrice24h": "1.38",
+        "changeRate": "0.0277",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "DASH-USDT",
-        "lastPrice": "0.0006206",
+        "lastPrice": "0.0006156",
         "highPrice24h": "0.0006316",
         "lowPrice24h": "0.0006155",
-        "changeRate": "-0.007",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "changeRate": "-0.0126",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "DGB-USDT",
-        "lastPrice": "0.002228",
-        "highPrice24h": "0.002253",
-        "lowPrice24h": "0.002127",
-        "changeRate": "0.0248",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "lastPrice": "0.002246",
+        "highPrice24h": "0.002275",
+        "lowPrice24h": "0.002133",
+        "changeRate": "0.0529",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "DOGE-USDT",
-        "lastPrice": "0.05041",
-        "highPrice24h": "0.05041",
-        "lowPrice24h": "0.04531",
-        "changeRate": "0.1033",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "lastPrice": "0.05027",
+        "highPrice24h": "0.05049",
+        "lowPrice24h": "0.04631",
+        "changeRate": "0.0855",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "DOT-USDT",
-        "lastPrice": "0.5962",
+        "lastPrice": "0.5942",
         "highPrice24h": "0.6007",
-        "lowPrice24h": "0.5629",
-        "changeRate": "0.0524",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "lowPrice24h": "0.5737",
+        "changeRate": "0.0357",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "ETC-USDT",
-        "lastPrice": "5.0494",
+        "lastPrice": "5.0276",
         "highPrice24h": "5.111",
-        "lowPrice24h": "4.6208",
-        "changeRate": "0.0825",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "lowPrice24h": "4.6861",
+        "changeRate": "0.0728",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "ETH-USDT",
-        "lastPrice": "0.03332",
+        "lastPrice": "0.033",
         "highPrice24h": "0.03369",
-        "lowPrice24h": "0.03217",
-        "changeRate": "0.0344",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "lowPrice24h": "0.03268",
+        "changeRate": "0.0054",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "LINK-USDT",
-        "lastPrice": "0.00017083",
+        "lastPrice": "0.00016842",
         "highPrice24h": "0.00017264",
-        "lowPrice24h": "0.0001686",
-        "changeRate": "0.005",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "lowPrice24h": "0.00016842",
+        "changeRate": "-0.0181",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "LTC-USDT",
-        "lastPrice": "0.02785",
-        "highPrice24h": "0.0284",
+        "lastPrice": "0.02745",
+        "highPrice24h": "0.02804",
         "lowPrice24h": "0.027",
-        "changeRate": "-0.0193",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "changeRate": "0.0025",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "QTUM-USDT",
         "lastPrice": "0.583",
         "highPrice24h": "0.588",
         "lowPrice24h": "0.54",
-        "changeRate": "0.0466",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "changeRate": "0.0318",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "SHIB-USDT",
-        "lastPrice": "0.00006674",
-        "highPrice24h": "0.00007251",
+        "lastPrice": "0.00006722",
+        "highPrice24h": "0.00007032",
         "lowPrice24h": "0.00006522",
-        "changeRate": "-0.0795",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "changeRate": "-0.0008",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "SOL-USDT",
-        "lastPrice": "20.214",
+        "lastPrice": "20.565",
         "highPrice24h": "21.19",
-        "lowPrice24h": "19.489",
-        "changeRate": "0.0316",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "lowPrice24h": "19.618",
+        "changeRate": "0.0345",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "TRX-USDT",
-        "lastPrice": "0.283",
-        "highPrice24h": "0.2837",
-        "lowPrice24h": "0.2802",
-        "changeRate": "0.0071",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "lastPrice": "0.2835",
+        "highPrice24h": "0.2843",
+        "lowPrice24h": "0.2805",
+        "changeRate": "0.006",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "UNI-USDT",
-        "lastPrice": "4.4842",
+        "lastPrice": "4.4787",
         "highPrice24h": "4.5068",
-        "lowPrice24h": "3.9591",
-        "changeRate": "0.1247",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "lowPrice24h": "4.0959",
+        "changeRate": "0.092",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "XLM-USDT",
-        "lastPrice": "0.00000256",
-        "highPrice24h": "0.00000262",
-        "lowPrice24h": "0.00000255",
-        "changeRate": "-0.0225",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "lastPrice": "0.00000252",
+        "highPrice24h": "0.0000026",
+        "lowPrice24h": "0.00000252",
+        "changeRate": "-0.0205",
+        "lastUpdated": "2026-12-19 15:46:47"
     },
     {
         "symbol": "XRP-USDT",
-        "lastPrice": "0.8036",
-        "highPrice24h": "0.8036",
+        "lastPrice": "0.8023",
+        "highPrice24h": "0.804",
         "lowPrice24h": "0.7605",
-        "changeRate": "0.0566",
-        "lastUpdated": "2026-12-19 10:36:28"
+        "changeRate": "0.0549",
+        "lastUpdated": "2026-12-19 15:46:47"
     }
 ]
 ```
 ---
 
-:zap: `2026-12-19 10:36:28` | Added : `lastPrice`
+:zap: `2026-12-19 15:46:47` | Added : `lastPrice`
 
-:zap: `2026-12-19 10:36:28` | Added : `highPrice24h`
+:zap: `2026-12-19 15:46:47` | Added : `highPrice24h`
 
-:zap: `2026-12-19 10:36:28` | Added : `lowPrice24h`
+:zap: `2026-12-19 15:46:47` | Added : `lowPrice24h`
 
-:zap: `2026-12-19 10:36:28` | Added : `changeRate`
+:zap: `2026-12-19 15:46:47` | Added : `changeRate`
 
-:zap: `2026-12-19 10:36:28` | Added : `lastUpdated`
+:zap: `2026-12-19 15:46:47` | Added : `lastUpdated`
 
 ---
 
